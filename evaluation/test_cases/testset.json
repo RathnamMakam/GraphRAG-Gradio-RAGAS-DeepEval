@@ -1,0 +1,592 @@
+[
+  {
+    "question": "What should I do to avoid eye damage from the laser light?",
+    "ground_truth": "To reduce the risk of injury or temporary vision effects, do not stare directly at the laser beam, do not view it directly with optical instruments, and do not direct the laser light at other people.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "644775fa0d3dd7684e404e70b8fa387c",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "How do I turn on the flashlight on this tool?",
+    "ground_truth": "The flashlight has a dual-function power button. To turn on the flashlight, press the power button firmly. Note that the lamp will automatically turn on in high power mode.",
+    "product_line": null,
+    "product": "flashlight",
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "644775fa0d3dd7684e404e70b8fa387c",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Does this device comply with safety standards?",
+    "ground_truth": "The device complies with standards 21 CFR 1040.10 and 1040.11, except when it complies with standard 60825-1 ed. 3, as described in the laser warning 56 dated May 8, 2019.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "644775fa0d3dd7684e404e70b8fa387c",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "How should I clean my tool without damaging the plastic parts?",
+    "ground_truth": "Use only mild soap and a damp cloth to clean the tool. Avoid using cleaning agents or solvents like gasoline, turpentine, lacquer thinner, paint thinner, chlorinated cleaning solvents, ammonia, or household detergents containing ammonia, as these can harm plastics and insulated parts.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "6ac99908325163c58f73b09bd709c54d",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "What is the best way to clean the lenses on this device?",
+    "ground_truth": "First, blow off any loose particles using clean compressed air. Then, carefully wipe the surface with a cotton swab that has been moistened with water.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "6ac99908325163c58f73b09bd709c54d",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Can I take the tool apart myself if it needs a repair?",
+    "ground_truth": "No. This tool has limited serviceable parts. Do not open the housing or disassemble the tool. For repairs, you should return it to a MILWAUKEE service facility.",
+    "product_line": null,
+    "product": "MILWAUKEE tool",
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "6ac99908325163c58f73b09bd709c54d",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Can I burn a damaged or dead Milwaukee tool to get rid of it?",
+    "ground_truth": "No. To reduce the risk of injury or explosion, never burn or incinerate a tool, even if it is damaged, dead, or completely discharged. Burning generates toxic vapors and materials.",
+    "product_line": "MILWAUKEE",
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "f853dcb5f4cb22ac23c64813ce41f453",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "\u00bfC\u00f3mo debo desechar mis bater\u00edas de litio-ion de Milwaukee?",
+    "ground_truth": "Always dispose of your battery in accordance with federal, state, and local regulations. Contact a recycling center in your area for more information regarding recycling locations. Note that even discharged batteries contain some energy.",
+    "product_line": "MILWAUKEE",
+    "product": "Lithium-ion batteries",
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "f853dcb5f4cb22ac23c64813ce41f453",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Are Milwaukee lithium-ion batteries environmentally friendly?",
+    "ground_truth": "Yes, MILWAUKEE lithium-ion batteries are more environmentally friendly than some other types of batteries for electric tools.",
+    "product_line": "MILWAUKEE",
+    "product": "Lithium-ion batteries",
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "f853dcb5f4cb22ac23c64813ce41f453",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Where should I charge my battery to ensure it's safe?",
+    "ground_truth": "You should charge the battery in a well-ventilated area. Do not block the charger vents and keep them clear to allow for proper ventilation. Additionally, ensure there are no smoking materials or open flames near the charging battery, as vented gases may explode.",
+    "product_line": null,
+    "product": "battery charger",
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "08d0b6b43f0a873f74192227e9e5b2bc",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "How should I unplug my charger to avoid damaging it?",
+    "ground_truth": "When unplugging the charger, you should pull the plug rather than the cord to reduce the risk of damage to the electrical plug and cord. Never carry the charger by its cord.",
+    "product_line": null,
+    "product": "battery charger",
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "08d0b6b43f0a873f74192227e9e5b2bc",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Can I use any attachment with my battery charger?",
+    "ground_truth": "No, you should only use recommended attachments. Using an attachment that is not recommended or sold by the battery charger or battery manufacturer may result in a risk of fire, electric shock, or personal injury.",
+    "product_line": null,
+    "product": "battery charger",
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "08d0b6b43f0a873f74192227e9e5b2bc",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "How should I store my Milwaukee Li-Ion battery to prevent damage?",
+    "ground_truth": "Store the product at room temperature away from moisture. Avoid damp locations to prevent terminal corrosion. Do not store at high temperatures (over 120\u00b0 F) for long periods, as this can cause permanent capacity loss.",
+    "product_line": "Milwaukee Li-Ion Battery",
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "c9170330d9c2f0614fa494b524bb8f7b",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "I've had my battery in storage for over a year. What should I do before using it?",
+    "ground_truth": "After about a year of storage, you should charge the product as normal.",
+    "product_line": "Milwaukee Li-Ion Battery",
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "c9170330d9c2f0614fa494b524bb8f7b",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Is it safe to burn a damaged or dead Milwaukee battery?",
+    "ground_truth": "No. To reduce the risk of injury or explosion, never burn or incinerate a tool even if it is damaged, dead, or completely discharged, as burning creates toxic fumes and materials.",
+    "product_line": "Milwaukee Li-Ion Battery",
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "c9170330d9c2f0614fa494b524bb8f7b",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Why is my laser light getting dimmer or having a lower output?",
+    "ground_truth": "The light enters a lower output to reduce flash light temperature. It will resume normal operation once it has returned to operating temperatures.",
+    "product_line": null,
+    "product": "Laser",
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "724b4a3799e55ecfbc531e3f12f6a484",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "How do I turn the laser on and off?",
+    "ground_truth": "To turn the laser on, press and hold the laser button. To turn it off, release the laser button.",
+    "product_line": null,
+    "product": "Laser",
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "724b4a3799e55ecfbc531e3f12f6a484",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "What should I do if my tool needs to be repaired?",
+    "ground_truth": "For repairs, you should return the tool, the battery pack, and the charger to the nearest authorized service center.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "1f5bf10e20614e215861b33165ef6730",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Can I use oil or solvents to clean my power tool?",
+    "ground_truth": "No, do not use oil or solvents to clean or lubricate your tool. Doing so can cause the plastic casing to become brittle and crack, which creates a risk of injury.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "1f5bf10e20614e215861b33165ef6730",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "How should I store my tool to prevent damage?",
+    "ground_truth": "Store the product at room temperature away from moisture. Do not expose the product to water or rain, or allow it to get wet, as this could damage the tool.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "1f5bf10e20614e215861b33165ef6730",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Est-ce que ces garanties s'appliquent si j'habite en France ?",
+    "ground_truth": "Non, ces garanties ne s'appliquent qu'aux produits vendus aux \u00c9tats-Unis et au Canada.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "9f4f8d7379ea427c5ff31ef34904defc",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Quelle est la dur\u00e9e de la garantie implicite de commercialit\u00e9 ?",
+    "ground_truth": "Dans la mesure o\u00f9 une telle stipulation d'exon\u00e9ration n'est pas permise par la loi, la dur\u00e9e des garanties implicites est limit\u00e9e \u00e0 la p\u00e9riode applicable des garanties expresses.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "9f4f8d7379ea427c5ff31ef34904defc",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "O\u00f9 puis-je trouver un centre de service pour mon produit ?",
+    "ground_truth": "Veuillez consulter l'onglet \u00ab Trouver un centre de service \u00bb pour localiser un centre de service.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "9f4f8d7379ea427c5ff31ef34904defc",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "What should I do to avoid eye damage from the laser beams emitted by the tool?",
+    "ground_truth": "To avoid eye damage, do not stare into the laser beam, do not view it directly with optical instruments, and do not point the laser light at others. To reduce the risk of injury or temporary effects on vision, do not look directly into the laser when it is on.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "e4257db35efda018ac9f8f446348c8d7",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "How do I turn on the flashlight on this device?",
+    "ground_truth": "To turn on the flashlight, press the dual function Power button firmly. The light will automatically turn on to the High Mode.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "e4257db35efda018ac9f8f446348c8d7",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Does the flashlight have different brightness settings when I turn it on?",
+    "ground_truth": "The flashlight features a dual function power button, and when turned on, the light will automatically default to High Mode.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "e4257db35efda018ac9f8f446348c8d7",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Does the Milwaukee warranty cover replacement of charging cables or wall plugs if they wear out?",
+    "ground_truth": "No, the warranty does not cover repair or replacement due to normal wear and tear, which includes items such as charging cables and wall plugs.",
+    "product_line": "Personal Lighting",
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "e5e310c6d026519ebb0abcc16fcd6aea",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Is the LED included in the personal lighting product warranty?",
+    "ground_truth": "No, the warranty does not cover the LED in personal lighting products, subject to the limitations specified in the warranty.",
+    "product_line": "Personal Lighting",
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "e5e310c6d026519ebb0abcc16fcd6aea",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "What is the warranty status for wireless chargers and batteries?",
+    "ground_truth": "The warranty does not cover batteries or wireless chargers; these products are covered by separate, independent warranties.",
+    "product_line": "Personal Lighting",
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "e5e310c6d026519ebb0abcc16fcd6aea",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "What should I do if the labels or nameplates on my tool are missing or unreadable?",
+    "ground_truth": "If the labels or nameplates are missing or unreadable, you should contact a MILWAUKEE service center to receive a free replacement tool.",
+    "product_line": "Milwaukee",
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "3efc3e11004254fd1a62166916f576ca",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Is it safe to leave the standby indicator near children?",
+    "ground_truth": "No, the standby indicator should be kept out of the reach of children because the hot lights can be dangerous.",
+    "product_line": "Milwaukee",
+    "product": "lamp",
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "3efc3e11004254fd1a62166916f576ca",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "What precautions should I take when using this device near children?",
+    "ground_truth": "Close supervision is required when the device is used near children. Additionally, the standby indicator must be kept out of their reach due to the danger of hot lights.",
+    "product_line": "Milwaukee",
+    "product": "lamp",
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "3efc3e11004254fd1a62166916f576ca",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "What is the model number for the rechargeable 250L penlight with laser?",
+    "ground_truth": "The model number (Cat. No.) is 2010R.",
+    "product_line": "Flashlights",
+    "product": "Rechargeable 250L Penlight w/ Laser",
+    "model": "2010R",
+    "error_code": null,
+    "source_chunk_id": "499530c6e999f1096fcdc76eaef43ce1",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Does the 2010R penlight have a laser feature?",
+    "ground_truth": "Yes, the 2010R is a rechargeable 250L penlight that includes a laser.",
+    "product_line": "Flashlights",
+    "product": "Rechargeable 250L Penlight w/ Laser",
+    "model": "2010R",
+    "error_code": null,
+    "source_chunk_id": "499530c6e999f1096fcdc76eaef43ce1",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Is the 2010R penlight battery powered or rechargeable?",
+    "ground_truth": "The 2010R penlight is rechargeable.",
+    "product_line": "Flashlights",
+    "product": "Rechargeable 250L Penlight w/ Laser",
+    "model": "2010R",
+    "error_code": null,
+    "source_chunk_id": "499530c6e999f1096fcdc76eaef43ce1",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "My battery light is flashing red and green. What does that mean and what should I do?",
+    "ground_truth": "A red and green flashing light indicates the battery is cold, wet, or faulty. You should allow the battery to warm up, dry out, or check if it failed to charge after 12 hours. If the problem persists, contact a MILWAUKEE service facility.",
+    "product_line": null,
+    "product": "Battery",
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "76505d02d0dc29ec9ab3702c376e1f5e",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "The indicator light on my battery is solid red. Is there a problem?",
+    "ground_truth": "Yes, a solid red light means the battery is too hot. You should allow the battery to cool down before use or charging.",
+    "product_line": null,
+    "product": "Battery",
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "76505d02d0dc29ec9ab3702c376e1f5e",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "How can I tell if my Milwaukee battery is fully charged?",
+    "ground_truth": "A solid green light indicates that the battery is 100% charged.",
+    "product_line": null,
+    "product": "Battery",
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "76505d02d0dc29ec9ab3702c376e1f5e",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Where is the best place to store my battery pack to avoid damage?",
+    "ground_truth": "Store the battery pack in a cool, dry place. Do not store it where temperatures may exceed 120\u00b0F (50\u00b0C), such as in direct sunlight, a vehicle, or a metal building during the summer.",
+    "product_line": null,
+    "product": "battery pack",
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "9e735d5fc10602fc3f6a65a3fd82d461",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "What should I do if the labels or nameplates on my tool are missing or unreadable?",
+    "ground_truth": "You should contact a MILWAUKEE service facility for a free replacement.",
+    "product_line": "Milwaukee",
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "9e735d5fc10602fc3f6a65a3fd82d461",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Is it safe to leave my idle light around children?",
+    "ground_truth": "No, you should store idle lights out of reach of children because warm lights can become hazardous in their hands.",
+    "product_line": null,
+    "product": "idle light",
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "9e735d5fc10602fc3f6a65a3fd82d461",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "What should I do if my battery is still not working after I let it cool down, warm up, or dry it?",
+    "ground_truth": "If the problem persists after letting the battery cool, warm up, or dry, you should contact a MILWAUKEE service center.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "9ef7bc2bb4e56d46ea689aa453e31847",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "How can I avoid damaging or discoloring surfaces when using this tool?",
+    "ground_truth": "To avoid damage or discoloration of surfaces due to high temperatures, do not place the tool with the lens facing downwards.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "9ef7bc2bb4e56d46ea689aa453e31847",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Is it safe to look directly at the light source while the tool is operating?",
+    "ground_truth": "No. To reduce the risk of injury, do not look directly at the operating light source.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "9ef7bc2bb4e56d46ea689aa453e31847",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Is Milwaukee responsible for lost profits if my tool fails?",
+    "ground_truth": "No. Milwaukee shall in no case be responsible for any incidental, special, or indirect damages, punitive damages, or any expense, attorney fees, costs, loss, or incidental damages arising from any product damage, failure, or defect, including specifically lost profits.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "dfc77b279830c0cf99e578b33f04de32",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Does this warranty replace any other verbal or written warranties?",
+    "ground_truth": "Yes. The warranties set forth are exclusive and replace any other express warranty, whether oral or written.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "dfc77b279830c0cf99e578b33f04de32",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Are there any limitations on the exclusion of direct or indirect damages in certain provinces?",
+    "ground_truth": "Yes. In certain provinces that do not allow the exclusion or limitation of direct or indirect damages, the restrictions mentioned in the documentation may not be applicable.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "dfc77b279830c0cf99e578b33f04de32",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Where is it unsafe to charge the battery?",
+    "ground_truth": "Do not charge the battery in rain, snow, damp, or wet locations.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "38c49fcff6e96e081bc9c08f2e68ddad",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Can I use the battery or charger near flammable materials or gas fumes?",
+    "ground_truth": "No, do not use the battery or charger in the presence of explosive atmospheres (gaseous fumes, dust, or flammable materials) because sparks may be generated when inserting or removing the battery, which could cause a fire.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "38c49fcff6e96e081bc9c08f2e68ddad",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "What should I do regarding the charger vents to ensure safety?",
+    "ground_truth": "You should charge in a well-ventilated area and do not block the charger vents; keep them clear to allow proper ventilation.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "38c49fcff6e96e081bc9c08f2e68ddad",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "How long is the warranty for the Milwaukee 2011R rechargeable portable lantern?",
+    "ground_truth": "The Milwaukee 2011R rechargeable portable lantern has a 2-year limited warranty.",
+    "product_line": "Lighting",
+    "product": "rechargeable portable lantern",
+    "model": "2011R",
+    "error_code": null,
+    "source_chunk_id": "680765c41f8a7b7ebdb3f19f1314fe4c",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "What does the warranty cover for the Milwaukee 2012R magnetic work light and headlamp?",
+    "ground_truth": "The warranty covers the product against defects in materials or workmanship. Milwaukee will repair or replace any part confirmed to be affected by such defects, subject to certain exceptions.",
+    "product_line": "Lighting",
+    "product": "magnetic work light and headlamp",
+    "model": "2012R",
+    "error_code": null,
+    "source_chunk_id": "680765c41f8a7b7ebdb3f19f1314fe4c",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Who is covered under the limited warranty for the 2010R rechargeable 250 L penlight with laser?",
+    "ground_truth": "The warranty is provided to the original purchaser.",
+    "product_line": "Lighting",
+    "product": "rechargeable penlight with laser",
+    "model": "2010R",
+    "error_code": null,
+    "source_chunk_id": "680765c41f8a7b7ebdb3f19f1314fe4c",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Where can I find a Milwaukee service center near me?",
+    "ground_truth": "You can find the nearest MILWAUKEE factory service center by using the Service Center Search in the Parts and Service section of the MILWAUKEE website at www.milwaukeetool.com, or by calling 1.800.SAWDUST (1.800.729.3878).",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "63ae4093da574e98062a6af434de58f6",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "What is the phone number for Milwaukee customer service to locate a repair center?",
+    "ground_truth": "You can call 1.800.SAWDUST (1.800.729.3878) to locate the nearest MILWAUKEE factory service center.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "63ae4093da574e98062a6af434de58f6",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Does this warranty apply to products purchased outside of the US and Canada?",
+    "ground_truth": "No, these warranties only apply to products sold in the USA and Canada.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "63ae4093da574e98062a6af434de58f6",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "What happens if I make unauthorized changes to my equipment?",
+    "ground_truth": "Any changes or modifications not expressly approved by the product compliance officer could void your right to operate the equipment.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "6f1b452d73d7556709d861f68fc9d560",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Is this device compliant with FCC regulations?",
+    "ground_truth": "Yes, after testing, it has been determined that this equipment complies with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "6f1b452d73d7556709d861f68fc9d560",
+    "source_file": "58-14-0158d1.pdf"
+  },
+  {
+    "question": "Can this tool cause radio interference?",
+    "ground_truth": "Yes, this equipment uses and can radiate high-frequency energy. If it is not installed according to the provided instructions, it may cause harmful interference to radio communications.",
+    "product_line": null,
+    "product": null,
+    "model": null,
+    "error_code": null,
+    "source_chunk_id": "6f1b452d73d7556709d861f68fc9d560",
+    "source_file": "58-14-0158d1.pdf"
+  }
+]
